@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Buy groceries",
+    "content": "Milk, eggs, bread, butter",
+    "tag": "Shopping"
+  },
+  {
+    "title": "Team meeting",
+    "content": "Discuss Q2 results",
+    "tag": "Meeting"
+  },
+  {
+    "title": "Morning run",
+    "content": "Run 5km in the park",
+    "tag": "Health"
+  },
+  {
+    "title": "Read a book",
+    "content": "Finish reading Atomic Habits",
+    "tag": "Personal"
+  },
+  {
+    "title": "Project deadline",
+    "content": "Submit final report by Friday",
+    "tag": "Work"
+  }
+]
