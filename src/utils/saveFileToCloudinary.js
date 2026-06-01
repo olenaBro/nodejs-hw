@@ -7,10 +7,16 @@ cloudinary.v2.config({
   api_secret: process.env.CLOUDINARY_API_SECRET,
 });
 
-export const saveFileToCloudinary = (buffer) => {
+export const saveFileToCloudinary = (buffer, userId) => {
   return new Promise((resolve, reject) => {
     const uploadStream = cloudinary.v2.uploader.upload_stream(
-      { folder: 'avatars' },
+      {
+        folder: 'avatars',
+        public_id: userId,
+        resource_type: 'image',
+        overwrite: true,
+        unique_filename: false,
+      },
       (error, result) => {
         if (error) reject(error);
         else resolve(result);
